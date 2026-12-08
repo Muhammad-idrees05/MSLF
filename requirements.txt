@@ -1,0 +1,10 @@
+# Tested together with Python 3.12 on the supplied model files.
+streamlit>=1.50
+plotly>=5.24
+numpy>=1.26
+pandas>=2.2
+joblib>=1.4
+scikit-learn==1.9.1
+xgboost>=3.0
+tensorflow>=2.20
+keras>=3.13.2
